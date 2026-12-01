@@ -94,6 +94,7 @@
         "image_parent_PjTGkK": {
           "type": "image_parent",
           "name": "Nov Promotion",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/BFCM_1800_by_600.jpg",
             "image_mb": "shopify://shop_images/1100_BY_750_7eea117d-7970-4998-b7f8-e9b297522141.jpg",
