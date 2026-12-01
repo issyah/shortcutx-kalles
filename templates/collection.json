@@ -56,6 +56,7 @@
         "image_parent_QjjCMR": {
           "type": "image_parent",
           "name": "Nov Promotion",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/1920_by_480_a1096ee0-759d-42d0-969e-19fd97837683.jpg",
             "image_mb": "shopify://shop_images/1080_by_1080.jpg",
