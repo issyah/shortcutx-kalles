@@ -101,10 +101,10 @@
           "type": "store_pickup",
           "settings": {}
         },
-        "text_XALYXN": {
-          "type": "text",
+        "custom_liquid_4WNJLC": {
+          "type": "custom_liquid",
           "settings": {
-            "text": "<p><strong>Save 5% on a one-time purchase of 4 packs of Toffee Nut Latte. Limited quantity.</strong></p>"
+            "custom_liquid": "<div class=\"sx-bundle-note\">\n  <p class=\"sx-bundle-note__offer\">Save 5% on a one-time purchase of 4 packs of Toffee Nut Latte.</p>\n  <p class=\"sx-bundle-note__sub\">5% Off auto-applied in your cart.</p>\n\n</div>\n\n<style>\n  .sx-bundle-note {\n    --sx-red: #9B1B1F; /* replace with the exact Shortcutx red hex */\n    margin: 12px 0;\n  }\n  .sx-bundle-note__offer {\n    color: var(--sx-red);\n    font-weight: 700;\n    font-size: 1rem;\n    line-height: 1.4;\n    margin: 0 0 4px;\n  }\n  .sx-bundle-note__sub {\n    color: #8A8A8A;\n    font-size: 0.8125rem; /* about 13px */\n    font-weight: 400;\n    line-height: 1.4;\n    margin: 0;\n  }\n</style>"
           }
         },
         "form": {
@@ -140,6 +140,13 @@
             "qty_val": "0",
             "advance_label": "Choose style",
             "advance_pr_list": []
+          }
+        },
+        "text_XALYXN": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p><strong>Save 5% on a one-time purchase of 4 packs of Toffee Nut Latte. Limited quantity.</strong></p>"
           }
         },
         "23551ebc-3be1-40d6-81b2-30f03478cccb": {
@@ -258,8 +265,9 @@
         "description",
         "order_MFGMHA",
         "1e8c05dd-a0a8-4e7e-b9b1-6e3572ad24e3",
-        "text_XALYXN",
+        "custom_liquid_4WNJLC",
         "form",
+        "text_XALYXN",
         "23551ebc-3be1-40d6-81b2-30f03478cccb",
         "size_delivery_ask",
         "95d4f334-8ea7-4cd2-b609-2373b1e848b8",
