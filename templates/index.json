@@ -527,6 +527,7 @@
         "image_parent_cTC4eN": {
           "type": "image_parent",
           "name": "black friday",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Wide_-_Black_Friday.jpg",
             "image_mb": "shopify://shop_images/Square_-_Black_Friday.jpg",
