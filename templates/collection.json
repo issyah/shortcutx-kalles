@@ -840,7 +840,6 @@
         "30594d23-d644-4653-9545-9ff769d2e6ab",
         "740319a4-8e19-4c70-b8a9-ada7cf235cbc"
       ],
-      "disabled": true,
       "settings": {
         "show_desc": false,
         "position_desc": "2",
@@ -899,6 +898,7 @@
     },
     "featured_collection_pfdh9B": {
       "type": "featured-collection",
+      "disabled": true,
       "name": "All_Products_collection",
       "settings": {
         "design_heading": "1",
