@@ -526,11 +526,10 @@
       "blocks": {
         "image_parent_cTC4eN": {
           "type": "image_parent",
-          "name": "black friday",
-          "disabled": true,
+          "name": "YES",
           "settings": {
-            "image": "shopify://shop_images/Wide_-_Black_Friday.jpg",
-            "image_mb": "shopify://shop_images/Square_-_Black_Friday.jpg",
+            "image": "shopify://shop_images/Shortcutx-YES-Desktop_Hero_Banner_-_2048_x_682.png",
+            "image_mb": "shopify://shop_images/Shortcutx-YES-Mobile_Hero_Banner_-_2048_x_2048.png",
             "image_position": "default",
             "cl_img": "",
             "link_img1": "shopify://collections/all",
@@ -692,6 +691,7 @@
         "image_parent_3bwAKy": {
           "type": "image_parent",
           "name": "Deep Sleep",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/2.png",
             "image_mb": "shopify://shop_images/2_8f9ede97-9e0f-4706-ad56-70c8f283aab6.png",
