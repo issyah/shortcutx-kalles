@@ -516,7 +516,7 @@
         "bl_image_yazr6N": {
           "type": "bl_image",
           "settings": {
-            "image1": "shopify://shop_images/6.svg",
+            "image1": "shopify://shop_images/Max_Red_DPP.jpg",
             "col_dk": "12",
             "col_tb": "12",
             "layout_des": "carousel",
